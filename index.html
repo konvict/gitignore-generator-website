@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>.gitignore 生成器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>.gitignore 文件生成器</h1>
+            <p>选择您的项目技术栈，自动生成推荐的 .gitignore 文件。</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <input type="text" id="searchInput" placeholder="搜索技术、框架或工具...">
+            </div>
+
+            <div class="options-container" id="optionsContainer">
+                <!-- 模板选项将由 JS 动态加载 -->
+            </div>
+
+            <div class="output-section">
+                <h2>生成的 .gitignore 内容</h2>
+                <textarea id="output" rows="20" readonly></textarea>
+                <button id="copyButton">复制到剪贴板</button>
+                <button id="downloadButton">下载 .gitignore</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>模板来源: <a href="https://github.com/github/gitignore" target="_blank">github/gitignore</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
